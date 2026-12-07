@@ -1,13 +1,24 @@
-import csv, json, math, hashlib, argparse
+import csv, json, math, hashlib, argparse, re
 from pathlib import Path
+
+def natural_key(path):
+    parts = [
+        (0, int(chunk), chunk) if chunk.isdigit() else (1, 0, chunk)
+        for chunk in re.split(r'(\d+)', path.stem.casefold())
+        if chunk
+    ]
+    return (parts, path.name.casefold(), str(path).casefold())
 
 parser=argparse.ArgumentParser(description='Extract only explicitly supplied photovoltaic J-V CSV files.')
 parser.add_argument('inputs',nargs='+',type=Path)
 parser.add_argument('--output',required=True,type=Path)
 parser.add_argument('--ff-threshold',type=float,default=45)
 parser.add_argument('--pce-threshold',type=float,default=8.5)
+parser.add_argument('--preserve-input-order',action='store_true',help='Keep explicit CLI file order instead of sorting by natural file number.')
 args=parser.parse_args()
 paths=list(dict.fromkeys(p.resolve() for p in args.inputs))
+if not args.preserve_input_order:
+    paths.sort(key=natural_key)
 files=[p.name for p in paths]
 keys=['Voc (V)','Jsc (mA/cm^2)','Fill Factor (%)','Efficiency (%)','Pmax (mW)','Imax (mA)','Vmax (V)','Rs (ohm)','Rsh (ohm)','Area (cm^2)','Isc (mA)']
 records=[]

@@ -12,12 +12,12 @@
     "matlab_draw"
   ],
   "files": {
-    "skills/data-pro-jv/SKILL.md": "9a5854721ac3d0cf82c048cdae69a363909e2e86653d17e901563984bb53ecd0",
+    "skills/data-pro-jv/SKILL.md": "0b74dfcb3d2fcb9f093c1ca73f4155daf75b14ec91518158957070267a5dc033",
     "skills/data-pro-jv/agents/openai.yaml": "2675900b0f1aa949ddb80d2af84fc9dbb3d00b520a3436b3b751d83c5b0a1ac2",
-    "skills/data-pro-jv/references/metric-selection.md": "ab8c41d0e4c29b81501db2a29c8e5af142329b1b1ddadf5c458f1180fcabfb09",
+    "skills/data-pro-jv/references/metric-selection.md": "247d31acbe6b720085b94a26db4d208c31f87205071664eccbe09b47b901b6bd",
     "skills/data-pro-jv/references/repeated-measurements.md": "5e5baff89154fcd805cc4b82f1585981ae8cb236d5997d09da2fe56a807f80c4",
     "skills/data-pro-jv/scripts/build_workbook.mjs": "1ae14b153749c875b7732fc2e0a53a8299f8a449230607458afb964c4d30e76f",
-    "skills/data-pro-jv/scripts/extract_jv.py": "41278766da1c9c7d1264d40332633198d3032f0a9fb28e696fea833db0bfdc7e",
+    "skills/data-pro-jv/scripts/extract_jv.py": "8f209b64bfda6671ff43dfeafec54f84374bda838b0e9c783ee5dfc7d1bb2326",
     "skills/data-pro-jv/scripts/finalize_workbook.py": "efa919a0b0ea684a82083eb35001ad26c831662e3f8d10041b26c0089b68745d",
     "skills/data-pro-jv/scripts/merge_batches.py": "7983d5d1fa272419f4804e90887671216154096b163f30d16212cbca319c5fb3",
     "skills/data-pro-jv/scripts/select_metrics.py": "35162655b943a031181c58c45147fe7e5dc348872c8a7c7eb61cfb46fb495349",
